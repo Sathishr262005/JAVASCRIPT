@@ -1,0 +1,85 @@
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .outer{
+            height: 100vh;
+            
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .left{
+            display: flex;
+            flex-basis: 50%;
+        }
+        .right{
+            display: flex;
+            flex-direction: column;
+            flex-basis: 50%;
+            justify-content: center;
+            align-items: center;
+            height: 100%;
+            width: 100%;
+            
+            background-color: skyblue;
+
+        }
+        .right>form>h1{
+            text-align: center;
+            text-transform: capitalize;
+            font-weight: bold;
+            text-shadow: 2px 2px 3px black;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+        .right>form{
+            border-radius: 12px;
+            height: 270px;
+            width: 280px;
+            padding: 20px;
+            background-color: white;
+        }
+        form>label{
+            text-transform: capitalize;
+            font-weight: bold;
+        }
+        input{
+            font-family: 'Times New Roman', Times, serif;
+            background-color: rgb(235, 233, 233);
+            text-transform: none;
+            text-align: center;
+            width: 100%;
+            padding: 5px;
+            margin-bottom: 15px;
+            border-radius: 6px;
+            border: none;
+        }
+        form>button{
+            background-color:blue;
+            color: white;
+            border: none;
+            width: 100%;
+            padding: 6px;
+            border-radius: 6px;
+            text-transform: uppercase;
+            font-weight: bold;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        .footer{
+            margin-top: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        .footer>a{
+            text-decoration: none;
+            text-transform: uppercase;
+            font-weight: bold;
+            font-size: 16px;
+        }
+        form>button:hover{
+            background-color:black;
+        }

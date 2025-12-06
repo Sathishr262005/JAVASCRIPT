@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event</title>
+
+    <style>
+        .color{
+            height: 100px;
+            width: 100px;
+            background-color: red;
+        }
+        .circle{
+            height: 200px;
+            width: 200px;
+            border-radius: 100px;
+            background-color: red;
+            margin-top: 40px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        #c{
+            color: white;
+        }
+
+        .output{
+            height: 250px;
+            width: 300px;
+            border: 2px solid black;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Event</h1>
+
+    <button onclick="display()">Display</button>
+    <button onclick="show()">Show</button>
+    <button onclick="hide()">Hide</button>
+
+    <h2>Hello Everyone, Welcome to event session</h2>
+
+    <h3>0</h3>
+
+    <button onclick="increase()">increase</button>
+    <button onclick="descrease()">descrease</button>
+    <button onclick="reset()">Reset</button>
+    <br>
+    <br>
+    <br>
+
+    <!-- <div class="color" on></div> -->
+     <button onclick="addRed()">Red</button>
+     <button ondblclick="addGreen()">Green</button>
+     <button onclick="addWhite()">White</button>
+     <button onclick="addBlack()">Black</button>
+
+     <div class="color" onmouseover="changecolor1()" onmouseleave="changecolor2()"></div>
+
+     <button class="btn1">Click</button>
+     
+     <button class="btn">Click Mee</button>
+
+     <div class="circle">
+    
+     </div>
+
+
+     <h2 class="key">Keyboard Event</h2>
+
+     <input type="text" name="" id="">
+
+     <div class="output"></div>
+
+
+
+    <script src="./event.js"></script>
+    
+</body>
+</html>

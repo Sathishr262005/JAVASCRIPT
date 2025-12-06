@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: whitesmoke;
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+h2{
+    padding: 10px;
+    text-shadow: 2px 3px 5px black;
+}
+.inner{
+    background-color: skyblue;
+
+    height: 100px;
+    width: 300px;
+    border-radius: 15px;
+    box-shadow: 2px 3px 5px black;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
